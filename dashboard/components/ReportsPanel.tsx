@@ -1,5 +1,6 @@
 'use client';
 
+/** Panel for viewing and exporting generated trading reports. */
 import React from 'react';
 import { ReportItem } from '../lib/types';
 import { getReportDownloadUrl } from '../lib/api';
