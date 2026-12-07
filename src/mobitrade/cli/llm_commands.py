@@ -1,3 +1,5 @@
+"""CLI commands for managing and benchmarking local LLMs."""
+
 import click
 from datetime import datetime
 from typing import Optional
