@@ -1,3 +1,4 @@
+# Multi-LLM trading tournament evaluation and ranking logic.
 """
 8-Model Tournament Leaderboard & Standings Engine.
 Deterministic rankings with strict tie-breaking hierarchy:
