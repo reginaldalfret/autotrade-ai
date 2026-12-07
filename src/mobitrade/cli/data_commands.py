@@ -1,3 +1,5 @@
+"""CLI commands for downloading, validating, and managing market data."""
+
 import click
 from datetime import datetime
 from tabulate import tabulate
