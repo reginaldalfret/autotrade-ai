@@ -1,5 +1,6 @@
 'use client';
 
+/** Live trading session monitor coordinating market and model updates. */
 import React from 'react';
 import { PortfolioStatus } from '../lib/types';
 
