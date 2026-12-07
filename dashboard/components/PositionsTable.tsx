@@ -1,5 +1,6 @@
 'use client';
 
+/** Table of open paper-trading positions and unrealized P&L. */
 import React from 'react';
 import { Position } from '../lib/types';
 
