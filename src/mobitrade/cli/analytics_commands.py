@@ -1,3 +1,4 @@
+# CLI commands for running portfolio and benchmark analytics.
 """
 CLI commands for Performance Analytics & Tournament Standings.
 """
