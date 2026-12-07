@@ -1,5 +1,6 @@
 'use client';
 
+/** Main AutoTrade AI trading research and paper-trading dashboard page. */
 import React, { useState, useEffect, useCallback } from 'react';
 import {
   RuntimeStatus,
