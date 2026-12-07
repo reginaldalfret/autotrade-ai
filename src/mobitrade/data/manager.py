@@ -1,3 +1,5 @@
+"""Data manager coordinating market data providers and caching."""
+
 import uuid
 from datetime import datetime, timedelta, timezone
 from typing import List, Dict, Any, Optional, Tuple
