@@ -1,5 +1,6 @@
 'use client';
 
+/** Summary KPI cards for win rate, Sharpe, drawdown, and P&L. */
 import React from 'react';
 import { PortfolioStatus } from '../lib/types';
 
