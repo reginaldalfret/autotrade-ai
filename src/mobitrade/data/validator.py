@@ -1,3 +1,5 @@
+"""Market data integrity and schema validation checks."""
+
 import hashlib
 from datetime import datetime, timedelta, time
 from typing import List, Dict, Any, Tuple, Set
