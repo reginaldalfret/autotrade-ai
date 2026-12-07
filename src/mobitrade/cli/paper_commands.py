@@ -1,3 +1,5 @@
+"""CLI commands for running and inspecting paper-trading sessions."""
+
 import click
 from datetime import datetime, timezone
 from tabulate import tabulate
