@@ -1,5 +1,6 @@
 'use client';
 
+/** Real-time activity feed of scanner, LLM, and paper-trade events. */
 import React from 'react';
 import { ActivityEvent } from '../lib/types';
 
