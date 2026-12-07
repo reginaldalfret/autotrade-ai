@@ -1,5 +1,6 @@
 'use client';
 
+/** Dashboard navigation sidebar component. */
 import React from 'react';
 
 interface SidebarProps {
