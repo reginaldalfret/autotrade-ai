@@ -1,5 +1,6 @@
 'use client';
 
+/** Panel surfacing risk engine limits, exposure, and guardrails. */
 import React from 'react';
 import { RiskStatus } from '../lib/types';
 
