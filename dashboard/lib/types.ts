@@ -1,3 +1,4 @@
+/** Shared TypeScript interfaces for dashboard trading and LLM payloads. */
 // TypeScript type definitions for AutoTrade AI Local Monitoring Dashboard
 
 export interface PipelineStep {
