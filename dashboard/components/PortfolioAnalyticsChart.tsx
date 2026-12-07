@@ -1,5 +1,6 @@
 'use client';
 
+/** Chart component visualizing equity curve and portfolio analytics. */
 import React from 'react';
 
 export const PortfolioAnalyticsChart: React.FC = () => {
