@@ -1,3 +1,4 @@
+# Hermes integration helpers for agent orchestration and messaging.
 """
 Hermes operator adapter export for autotrade_ai package.
 """
