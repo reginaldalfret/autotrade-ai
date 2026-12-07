@@ -1,5 +1,6 @@
 'use client';
 
+/** Panel summarizing model learning metrics and feedback loops. */
 import React from 'react';
 
 interface LearningPanelProps {
