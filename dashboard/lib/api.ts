@@ -1,3 +1,4 @@
+/** Typed API client helpers for communicating with the AutoTrade AI backend. */
 // API Client for AutoTrade AI Dashboard
 import {
   RuntimeStatus,
