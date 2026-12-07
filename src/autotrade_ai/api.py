@@ -1,3 +1,4 @@
+# AutoTrade AI FastAPI application entrypoint and endpoint exports.
 """
 AutoTrade AI Local Operator API runner.
 Supports: python -m autotrade_ai.api
