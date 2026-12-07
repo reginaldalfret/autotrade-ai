@@ -1,3 +1,4 @@
+# Quantitative performance metrics (Sharpe, drawdown, win rate).
 """
 Mathematical Performance Metrics Engine.
 Deterministic, pure functions for computing P&L, Drawdowns,
