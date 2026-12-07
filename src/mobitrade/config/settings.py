@@ -1,3 +1,5 @@
+"""Application settings loader backed by YAML configs and env vars."""
+
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 import yaml
