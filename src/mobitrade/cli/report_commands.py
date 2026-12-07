@@ -1,3 +1,4 @@
+# CLI commands for generating daily and periodic trading reports.
 """
 CLI commands for Automated Daily PDF Report Generation.
 """
