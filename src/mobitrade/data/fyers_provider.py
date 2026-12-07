@@ -1,3 +1,5 @@
+"""Market data provider adapter for Fyers NSE feeds."""
+
 import os
 import requests
 from datetime import datetime, timezone
