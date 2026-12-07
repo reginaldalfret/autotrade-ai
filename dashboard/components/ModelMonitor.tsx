@@ -1,5 +1,6 @@
 'use client';
 
+/** Monitor tracking latency and throughput across eight local LLMs. */
 import React from 'react';
 import { RuntimeStatus } from '../lib/types';
 
