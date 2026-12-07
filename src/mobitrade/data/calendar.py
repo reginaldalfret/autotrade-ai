@@ -1,3 +1,5 @@
+"""NSE market trading calendar, holidays, and session hours."""
+
 from datetime import datetime, date, time
 from typing import List, Optional, Set
 import zoneinfo
