@@ -1,3 +1,5 @@
+"""Benchmark script measuring local Redis throughput and latency."""
+
 import time
 import sqlite3
 from mobitrade.transport.redis_service import redis_service, RedisStreamName
