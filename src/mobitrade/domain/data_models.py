@@ -1,3 +1,5 @@
+"""Core domain dataclasses for bars, signals, orders, and trades."""
+
 from datetime import datetime, date, time, timedelta
 from enum import Enum
 from typing import Optional, List, Dict, Any
