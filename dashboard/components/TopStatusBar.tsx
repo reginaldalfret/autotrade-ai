@@ -1,5 +1,6 @@
 'use client';
 
+/** Top status bar showing market state and active session indicators. */
 import React, { useState, useEffect } from 'react';
 import { HealthStatus, RiskStatus } from '../lib/types';
 import { runSession } from '../lib/api';
