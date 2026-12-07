@@ -1,3 +1,4 @@
+/** Root Next.js App Router layout for the AutoTrade AI dashboard. */
 import './globals.css';
 import type { Metadata } from 'next';
 
