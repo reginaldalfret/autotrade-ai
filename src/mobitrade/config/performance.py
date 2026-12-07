@@ -1,3 +1,4 @@
+# Performance tuning and hardware acceleration configuration helpers.
 """
 LLM Performance Profile module for AutoTrade AI.
 Defines runtime configurations, hardware resource allocations, and benchmark results
