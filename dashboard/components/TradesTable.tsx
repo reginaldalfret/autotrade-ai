@@ -1,5 +1,6 @@
 'use client';
 
+/** Table of executed paper trades with timestamps and fill prices. */
 import React from 'react';
 import { Trade } from '../lib/types';
 
