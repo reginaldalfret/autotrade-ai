@@ -1,3 +1,4 @@
+# REST API routes for dashboard data, models, and paper trading.
 """
 FastAPI Routes for AutoTrade AI Local Operator API.
 Deterministic endpoints exposing health, models, portfolio, positions, trades,
