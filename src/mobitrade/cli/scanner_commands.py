@@ -1,3 +1,5 @@
+"""CLI commands for running the NSE opportunity scanner."""
+
 import click
 from datetime import datetime
 from pathlib import Path
