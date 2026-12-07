@@ -1,5 +1,6 @@
 'use client';
 
+/** Panel presenting strategy performance analytics and return breakdowns. */
 import React from 'react';
 
 interface AnalyticsPanelProps {
