@@ -1,3 +1,5 @@
+"""CLI commands for fetching external news and macro information."""
+
 import click
 from datetime import datetime
 from typing import Optional
