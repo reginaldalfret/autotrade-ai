@@ -1,3 +1,4 @@
+# Pydantic request and response schemas for the MobiTrade API.
 """
 Pydantic Schemas for AutoTrade AI Local Operator API.
 Deterministic request and response models for Hermes / operator interactions.
