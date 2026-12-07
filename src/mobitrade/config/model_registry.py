@@ -1,3 +1,5 @@
+"""Registry of supported local LLM configurations and capabilities."""
+
 from pathlib import Path
 from typing import List, Dict, Optional
 from mobitrade.config.settings import ModelConfig, load_yaml_config
