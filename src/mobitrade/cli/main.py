@@ -1,3 +1,5 @@
+"""Main CLI entrypoint registering all AutoTrade AI subcommands."""
+
 import click
 from mobitrade.config.model_registry import ModelRegistry
 from mobitrade.config.settings import load_yaml_config
