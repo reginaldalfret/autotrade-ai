@@ -1,3 +1,5 @@
+"""CLI commands for feature engineering pipelines."""
+
 import click
 from tabulate import tabulate
 from mobitrade.domain.data_models import Timeframe
