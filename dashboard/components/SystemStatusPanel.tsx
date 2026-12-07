@@ -1,5 +1,6 @@
 'use client';
 
+/** System health panel for local services, Redis, and Ollama. */
 import React from 'react';
 
 interface SystemStatusPanelProps {
