@@ -1,3 +1,4 @@
+# CLI commands for inspecting and verifying audit logs.
 """
 CLI commands for Tamper-Evident Cryptographic Audit Logging.
 """
