@@ -1,5 +1,6 @@
 'use client';
 
+/** Panel displaying immutable trading and LLM decision audit logs. */
 import React, { useState } from 'react';
 import { AuditVerify } from '../lib/types';
 import { getAuditVerify } from '../lib/api';
