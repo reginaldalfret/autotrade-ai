@@ -1,3 +1,4 @@
+# Core analytics engine computing portfolio and strategy metrics.
 """
 Comprehensive Performance Analytics Engine.
 Performs read-only financial computations, multi-day rollups,
