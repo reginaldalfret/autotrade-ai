@@ -1,3 +1,4 @@
+# FastAPI app factory and middleware configuration for MobiTrade.
 """
 FastAPI Application Factory for AutoTrade AI Local Operator API.
 Deterministic, localhost-only HTTP interface for Hermes Agent operator tooling.
