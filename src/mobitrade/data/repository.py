@@ -1,3 +1,5 @@
+"""Persistence repository for market bars and trading artifacts."""
+
 import os
 import json
 from pathlib import Path
