@@ -1,5 +1,6 @@
 'use client';
 
+/** Card displaying the currently active local LLM and runtime status. */
 import React from 'react';
 import { RuntimeStatus } from '../lib/types';
 
