@@ -1,3 +1,5 @@
+"""Domain model for paper-trading account balances and margin."""
+
 from datetime import datetime
 from typing import List, Optional
 from mobitrade.domain.enums import AccountState, OrderStatus
