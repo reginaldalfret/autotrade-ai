@@ -1,3 +1,5 @@
+"""Local cached OHLCV market data provider."""
+
 import json
 import zoneinfo
 from pathlib import Path
