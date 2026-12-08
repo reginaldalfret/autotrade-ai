@@ -1,3 +1,4 @@
+# Benchmark runner comparing latency and accuracy across local LLMs.
 """
 AutoTrade AI - Local LLM Benchmark Runner.
 
