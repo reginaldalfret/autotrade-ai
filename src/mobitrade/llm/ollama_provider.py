@@ -1,3 +1,5 @@
+"""Ollama HTTP provider client for running local LLMs."""
+
 import json
 import time
 import urllib.request
