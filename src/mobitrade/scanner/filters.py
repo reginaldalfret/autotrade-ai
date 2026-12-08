@@ -1,3 +1,5 @@
+"""Liquidity, price, and volatility filters for NSE symbol screening."""
+
 from datetime import datetime
 from typing import Tuple, Optional, List
 from mobitrade.domain.data_models import Instrument, HistoricalCandle, DataStatus
