@@ -1,3 +1,5 @@
+"""Domain models for NSE opportunity scanner candidates and scores."""
+
 from datetime import datetime
 from enum import Enum
 from typing import Optional, Dict, Any, List
