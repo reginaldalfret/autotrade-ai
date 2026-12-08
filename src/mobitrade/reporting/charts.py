@@ -1,3 +1,4 @@
+# Chart generation helpers for equity curves and performance visuals.
 """
 Deterministic Matplotlib Chart Generator for Daily PDF Reports.
 Uses headless 'Agg' backend to generate crisp visualizations for PDF inclusion.
