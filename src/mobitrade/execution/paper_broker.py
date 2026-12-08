@@ -1,3 +1,5 @@
+"""Simulated paper-trading broker executing orders with slippage and fees."""
+
 import uuid
 from datetime import datetime
 from typing import Dict, List, Optional
