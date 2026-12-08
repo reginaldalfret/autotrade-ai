@@ -1,3 +1,4 @@
+# Client wrapper for Hermes orchestration and agent communication.
 """
 HTTP Client for Hermes Operator interacting with AutoTrade AI Local Operator API.
 Deterministic, isolated client with strict error and timeout boundaries.
