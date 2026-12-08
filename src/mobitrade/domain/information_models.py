@@ -1,3 +1,5 @@
+"""Domain models for external news, macro, and corporate announcements."""
+
 import hashlib
 from datetime import datetime
 from enum import Enum
