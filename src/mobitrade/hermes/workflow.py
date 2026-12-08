@@ -1,3 +1,4 @@
+# Workflow orchestration connecting scanner, LLMs, and paper execution.
 """
 Hermes Operator Example Workflows for AutoTrade AI.
 Demonstrates orchestrating multi-step operator actions via the localhost API:
