@@ -1,3 +1,5 @@
+"""Domain types for risk checks, limits, and position sizing."""
+
 from datetime import datetime
 from typing import Optional, Dict, Any
 from pydantic import BaseModel, Field
