@@ -1,3 +1,4 @@
+# Persistence layer storing learning artifacts and evaluations.
 """
 SQLite Persistence Layer for AutoTrade AI Self-Learning Engine.
 Manages observations, model performance profiles, versioned strategy configurations, and validation records.
