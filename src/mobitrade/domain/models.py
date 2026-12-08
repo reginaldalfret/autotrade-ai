@@ -1,3 +1,5 @@
+"""Core shared domain models across MobiTrade modules."""
+
 from datetime import datetime
 from typing import Dict, Any, Optional
 from pydantic import BaseModel, Field
