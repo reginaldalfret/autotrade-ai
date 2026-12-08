@@ -1,3 +1,4 @@
+# Runtime telemetry and health monitor for trading sessions.
 """
 In-Process Runtime Activity Monitor for AutoTrade AI (Phase 12).
 Tracks live AI model execution phases (LOAD, INFERENCE, VALIDATION, RECORD, UNLOAD),
