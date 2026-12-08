@@ -1,3 +1,5 @@
+"""Scheduler coordinating multi-LLM round-robin or parallel evaluation."""
+
 import uuid
 import time
 import json
