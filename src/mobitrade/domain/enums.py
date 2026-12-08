@@ -1,3 +1,5 @@
+"""Domain enumerations for order sides, regimes, signals, and statuses."""
+
 from enum import Enum
 
 class Action(str, Enum):
