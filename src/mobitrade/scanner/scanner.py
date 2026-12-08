@@ -1,3 +1,5 @@
+"""Main NSE opportunity scanner ranking actionable equity setups."""
+
 import uuid
 from datetime import datetime
 from typing import List, Dict, Any, Optional, Tuple
