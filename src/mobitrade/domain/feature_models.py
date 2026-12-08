@@ -1,3 +1,5 @@
+"""Dataclasses representing engineered technical and market features."""
+
 from datetime import datetime
 from enum import Enum
 from typing import Optional, Dict, Any
