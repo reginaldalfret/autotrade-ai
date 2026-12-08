@@ -1,3 +1,4 @@
+# Domain models for learning insights and evaluation records.
 """
 Domain and Data Models for AutoTrade AI Self-Learning Engine (Phase 11).
 Structured schemas for observations, profiles, candidate strategies, and validation reports.
