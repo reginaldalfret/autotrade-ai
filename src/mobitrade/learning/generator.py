@@ -1,3 +1,4 @@
+# Insight generator synthesizing structured lessons from trade logs.
 """
 Candidate Strategy Improvement Generator for AutoTrade AI.
 Generates structured candidate parameter proposals based on verified learning observations.
