@@ -1,3 +1,5 @@
+"""Point-in-time market and portfolio snapshot domain models."""
+
 import uuid
 from datetime import datetime, timezone
 from typing import Optional, Dict, Any
