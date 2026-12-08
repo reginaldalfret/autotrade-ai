@@ -1,3 +1,4 @@
+# Evaluator scoring historical LLM trading decisions against outcomes.
 """
 Deterministic Replay Evaluator and Overfitting Validator for AutoTrade AI.
 Rigorously evaluates candidate strategy improvements against historical trade replays.
