@@ -1,3 +1,5 @@
+"""Domain models for trading orders, fills, and positions."""
+
 from datetime import datetime
 from typing import Optional, Dict, Any
 from pydantic import BaseModel, Field, model_validator
