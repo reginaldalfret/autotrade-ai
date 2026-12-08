@@ -1,3 +1,5 @@
+"""Portfolio manager tracking cash, holdings, exposure, and P&L."""
+
 from datetime import datetime
 from typing import Dict, List, Optional
 from mobitrade.domain.models import Position, PortfolioSnapshot
