@@ -1,3 +1,5 @@
+"""JSON schema and guardrail validator for LLM trading decisions."""
+
 import json
 from typing import Tuple, Optional, Dict, Any
 from mobitrade.domain.llm_models import LLMAction, ValidationStatus
