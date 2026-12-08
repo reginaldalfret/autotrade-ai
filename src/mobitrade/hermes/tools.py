@@ -1,3 +1,4 @@
+# Tool definitions exposed to Hermes trading agents.
 """
 Hermes Tool Definitions and Dispatcher for AutoTrade AI.
 Exposes safe, structured tools with strict risk and domain boundary prompts for agent consumption.
