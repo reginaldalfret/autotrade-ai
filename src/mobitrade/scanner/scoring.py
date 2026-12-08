@@ -1,3 +1,5 @@
+"""Composite scoring functions for ranking scanned NSE candidates."""
+
 import math
 from typing import Dict, Any, Optional
 from mobitrade.domain.feature_models import TechnicalFeatures, TrendClassification
