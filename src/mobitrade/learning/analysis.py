@@ -1,3 +1,4 @@
+# Post-trade learning analysis identifying winning and losing patterns.
 """
 Trade Error Analysis and Statistical Pattern Discovery for AutoTrade AI.
 Classifies recurring weaknesses, aggregates model profiles, and computes sample-calibrated metrics.
