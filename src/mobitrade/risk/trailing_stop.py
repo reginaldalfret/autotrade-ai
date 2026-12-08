@@ -1,3 +1,5 @@
+"""Trailing stop-loss calculation and trigger evaluation logic."""
+
 from typing import Dict, Optional
 
 class TrailingStopState:
