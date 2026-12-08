@@ -1,3 +1,5 @@
+"""Deterministic mock LLM provider for offline tests and dry runs."""
+
 import json
 import time
 from typing import List, Optional, Dict, Any
