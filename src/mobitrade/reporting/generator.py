@@ -1,3 +1,4 @@
+# Report generator compiling daily and session trading summaries.
 """
 Automated Executive Daily PDF Trading Report Generator.
 Generates institutional multi-page PDF reports using ReportLab,
