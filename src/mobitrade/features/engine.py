@@ -1,3 +1,5 @@
+"""Feature engineering engine computing indicators from OHLCV bars."""
+
 import math
 from datetime import datetime, date
 from typing import List, Optional
