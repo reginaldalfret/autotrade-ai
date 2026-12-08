@@ -1,3 +1,5 @@
+"""Persistence repository for computed feature vectors."""
+
 from pathlib import Path
 from typing import List, Optional
 import json
