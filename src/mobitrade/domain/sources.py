@@ -1,3 +1,5 @@
+"""Domain models for external information source provenance."""
+
 from datetime import datetime
 from typing import Optional
 from pydantic import BaseModel, Field
