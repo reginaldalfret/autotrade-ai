@@ -1,3 +1,5 @@
+"""Domain models for daily and tournament trading reports."""
+
 from datetime import datetime
 from typing import Dict, Any, List, Optional
 from pydantic import BaseModel, Field
