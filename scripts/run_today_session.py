@@ -1,3 +1,4 @@
+# Script to run a live or simulated NSE trading session for the current day.
 """
 AutoTrade AI - Today's Live Paper-Trading Session Runner (2026-09-17).
 Executes against live NSE cash-market data using real Ollama models,
