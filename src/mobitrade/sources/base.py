@@ -1,3 +1,5 @@
+"""Base interface for external market news and macro data sources."""
+
 from abc import ABC, abstractmethod
 from datetime import datetime
 from typing import List, Optional, Dict, Any
