@@ -1,3 +1,5 @@
+"""Persistence layer for paper-trading state and trade history."""
+
 import sqlite3
 import json
 import uuid
