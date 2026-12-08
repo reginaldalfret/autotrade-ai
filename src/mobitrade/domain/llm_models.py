@@ -1,3 +1,5 @@
+"""Structured request and decision schemas for local LLM inference."""
+
 from datetime import datetime
 from enum import Enum
 from typing import Optional, Dict, Any, List
