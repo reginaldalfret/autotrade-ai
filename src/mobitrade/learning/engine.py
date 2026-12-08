@@ -1,3 +1,4 @@
+# Adaptive learning engine updating prompt and strategy insights.
 """
 AutoTrade AI Self-Learning & Continuous Improvement Engine (Phase 11).
 Orchestrates trade error analysis, profile generation, candidate improvements,
