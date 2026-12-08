@@ -1,3 +1,5 @@
+"""Typing protocols defining provider, broker, and LLM interfaces."""
+
 from typing import Protocol, List, Optional
 from datetime import datetime
 from mobitrade.domain.models import MarketTick, OHLCVCandle, MarketSnapshot, TechnicalFeatures, Position, PortfolioSnapshot
