@@ -1,3 +1,5 @@
+"""NSE equity universe loader and symbol metadata definitions."""
+
 from datetime import datetime, date
 from typing import List, Optional, Dict, Any
 from mobitrade.domain.data_models import Instrument
