@@ -1,3 +1,5 @@
+"""Abstract base class for local LLM provider implementations."""
+
 from abc import ABC, abstractmethod
 from typing import List, Optional, Dict, Any
 
