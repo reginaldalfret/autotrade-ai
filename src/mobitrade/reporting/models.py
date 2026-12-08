@@ -1,3 +1,4 @@
+# Structured data models for generated trading reports.
 """
 Data models for Daily Trading Reports.
 Pydantic schemas ensuring deterministic report structuring.
