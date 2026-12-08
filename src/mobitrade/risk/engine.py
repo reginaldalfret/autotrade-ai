@@ -1,3 +1,5 @@
+"""Risk management engine enforcing drawdown, exposure, and order limits."""
+
 from datetime import datetime
 from mobitrade.domain.enums import Action, RiskDecision
 from mobitrade.domain.trading import TradeDecision
