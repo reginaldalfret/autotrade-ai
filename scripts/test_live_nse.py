@@ -1,3 +1,5 @@
+"""Integration smoke test verifying live NSE data connectivity."""
+
 import requests
 import json
 import time
