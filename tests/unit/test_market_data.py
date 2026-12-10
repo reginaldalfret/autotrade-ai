@@ -1,3 +1,5 @@
+"""Unit tests for market data providers, calendar, and validation."""
+
 import pytest
 from datetime import datetime, date, time, timezone
 import zoneinfo
