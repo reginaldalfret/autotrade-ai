@@ -1,3 +1,4 @@
+# Hardware and inference performance profile for SmolLM local LLM.
 model_id: smollm
 runtime: ollama
 context_size: 2048
