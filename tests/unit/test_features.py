@@ -1,3 +1,5 @@
+"""Unit tests for technical indicator feature engineering."""
+
 import pytest
 from datetime import datetime, date, timedelta
 from pathlib import Path
