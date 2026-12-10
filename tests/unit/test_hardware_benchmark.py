@@ -1,3 +1,4 @@
+# Unit tests for local LLM hardware detection and benchmarking.
 """
 Unit tests for GPU environment detection and LLM benchmark runner.
 Tests hardware discovery, single-model sequential VRAM residency,
