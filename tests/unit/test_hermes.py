@@ -1,3 +1,4 @@
+# Unit tests for Hermes workflow orchestration and tool bindings.
 """
 Unit and Integration Tests for Hermes Operator Adapter (Phase 10).
 Validates tools, client, error handling, risk boundary descriptions, and daily workflow.
