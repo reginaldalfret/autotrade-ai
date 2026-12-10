@@ -1,4 +1,5 @@
 #!/bin/bash
+# WSL startup script launching local AutoTrade AI background services.
 # AutoTrade AI - WSL Service Helper
 set -e
 
