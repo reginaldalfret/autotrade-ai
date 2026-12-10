@@ -1,3 +1,5 @@
+"""Unit tests for risk guardrails, drawdown limits, and trailing stops."""
+
 import pytest
 from datetime import datetime
 from mobitrade.domain.enums import Action, RiskDecision, AccountState
