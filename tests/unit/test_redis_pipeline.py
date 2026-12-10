@@ -1,3 +1,4 @@
+# Unit tests for Redis transport and caching pipeline.
 """
 Unit Tests for Phase 13 Redis Fast Event and Execution Pipeline.
 Verifies connection, stream creation, consumer groups, idempotency/deduplication,
