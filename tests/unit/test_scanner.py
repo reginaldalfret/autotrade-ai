@@ -1,3 +1,5 @@
+"""Unit tests for NSE opportunity scanner filters and scoring."""
+
 import pytest
 from datetime import datetime, date, time, timedelta
 from typing import List
