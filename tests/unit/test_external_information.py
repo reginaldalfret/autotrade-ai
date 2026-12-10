@@ -1,3 +1,5 @@
+"""Unit tests for external news/macro ingestion and deduplication."""
+
 import pytest
 from datetime import datetime, timezone, timedelta
 from mobitrade.domain.data_models import HistoricalCandle, Timeframe
