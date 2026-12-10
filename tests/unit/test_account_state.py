@@ -1,3 +1,5 @@
+"""Unit tests for paper-trading account state and margin accounting."""
+
 import pytest
 from mobitrade.domain.account import Account
 from mobitrade.domain.enums import AccountState
