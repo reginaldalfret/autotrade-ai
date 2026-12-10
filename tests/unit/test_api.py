@@ -1,3 +1,4 @@
+# Unit tests for FastAPI endpoint handlers and response schemas.
 """
 Unit tests for AutoTrade AI Local Operator API (Phase 9).
 Tests all 10 endpoints, CORS policy, deterministic replay, and risk boundary reporting.
