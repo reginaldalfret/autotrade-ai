@@ -1,3 +1,4 @@
+# Transaction cost, brokerage, STT, and slippage assumptions for NSE equities.
 version: "1.0.0"
 
 costs:
