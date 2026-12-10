@@ -1,3 +1,5 @@
+"""Persistence layer for ingested external information items."""
+
 import json
 import sqlite3
 from pathlib import Path
