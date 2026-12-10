@@ -1,3 +1,5 @@
+"""Deduplication helpers removing duplicate news and announcement items."""
+
 import re
 from typing import List, Dict
 from mobitrade.domain.information_models import ExternalInformation
