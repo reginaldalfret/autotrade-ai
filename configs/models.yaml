@@ -1,3 +1,4 @@
+# Registry of eight local LLMs and their Ollama model tags.
 version: "1.0.0"
 provider_default: "ollama"
 base_url: "http://localhost:11434"
