@@ -1,3 +1,5 @@
+"""Unit tests for simulated paper-broker order execution and fills."""
+
 import pytest
 from datetime import datetime
 from mobitrade.domain.enums import OrderSide, OrderStatus
