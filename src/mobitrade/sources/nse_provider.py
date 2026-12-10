@@ -1,3 +1,5 @@
+"""NSE corporate filings and exchange announcement provider."""
+
 import uuid
 import logging
 from datetime import datetime, timezone
