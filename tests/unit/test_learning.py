@@ -1,3 +1,4 @@
+# Unit tests for post-trade learning analysis and insight generation.
 """
 Unit tests for AutoTrade AI Self-Learning Engine (Phase 11).
 Tests error analysis, model profiles, candidate generation, deterministic validation,
