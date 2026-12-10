@@ -1,3 +1,5 @@
+"""Integration tests covering full paper-trading session lifecycle."""
+
 import pytest
 from datetime import datetime, timedelta
 from mobitrade.domain.sources import ExternalSource
