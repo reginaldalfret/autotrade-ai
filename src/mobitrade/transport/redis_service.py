@@ -1,3 +1,4 @@
+# Redis pub/sub and state cache transport service.
 """
 Redis Fast Event & Execution Pipeline Service (Phase 13).
 High-speed in-memory transport and event bus between market data, opportunity scanner,
