@@ -1,3 +1,4 @@
+# Hardware and inference performance profile for Gemma local LLM.
 model_id: gemma
 runtime: ollama
 context_size: 2048
