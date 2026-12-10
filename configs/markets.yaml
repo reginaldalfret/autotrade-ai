@@ -1,3 +1,4 @@
+# NSE market session hours, holidays, and exchange parameters.
 version: "1.0.0"
 
 markets:
