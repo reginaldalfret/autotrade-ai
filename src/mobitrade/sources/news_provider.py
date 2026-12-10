@@ -1,3 +1,5 @@
+"""News feed provider for NSE equity and sector headlines."""
+
 import uuid
 import logging
 from datetime import datetime, timezone
