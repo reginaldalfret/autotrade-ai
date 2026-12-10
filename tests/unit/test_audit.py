@@ -1,3 +1,5 @@
+"""Unit tests for structured audit logging and verification."""
+
 import pytest
 import tempfile
 from pathlib import Path
