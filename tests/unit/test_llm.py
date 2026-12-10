@@ -1,3 +1,5 @@
+"""Unit tests for local LLM provider clients and decision validation."""
+
 import pytest
 import json
 from datetime import datetime, timezone, timedelta
