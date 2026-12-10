@@ -1,3 +1,4 @@
+# Unit tests for hardware performance profile configuration.
 """
 Unit tests for LLMPerformanceProfile and configuration loader/saver.
 """
