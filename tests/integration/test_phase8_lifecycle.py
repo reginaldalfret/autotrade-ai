@@ -1,3 +1,4 @@
+# Integration tests verifying end-to-end Phase 8 trading lifecycle.
 """
 Phase 8 End-to-End Integration Lifecycle Test.
 Verifies complete execution: paper trading -> auto square-off ->
