@@ -1,3 +1,4 @@
+# Unit tests for daily trading report and chart generation.
 """
 Unit tests for PDF Report Generation and Visualizations.
 """
