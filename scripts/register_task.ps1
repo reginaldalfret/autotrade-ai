@@ -1,3 +1,4 @@
+# Windows Task Scheduler registration script for AutoTrade AI.
 # Register AutoTrade AI - Start on Login Scheduled Task
 $TaskName = "AutoTrade AI - Start on Login"
 $ScriptPath = "D:\Trading LLM\MobiTradeAI\scripts\windows_start_autotrade.ps1"
