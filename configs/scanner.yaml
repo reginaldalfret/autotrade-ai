@@ -1,3 +1,4 @@
+# Opportunity scanner universe, filters, and ranking weights.
 scanner:
   scanner_version: "1.0.0"
   configuration_version: "1.0.0"
