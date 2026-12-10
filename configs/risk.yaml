@@ -1,3 +1,4 @@
+# Risk management limits, position sizing, and stop-loss rules.
 version: "1.0.0"
 
 rules:
