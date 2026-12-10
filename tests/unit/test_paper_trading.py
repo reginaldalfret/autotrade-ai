@@ -1,3 +1,5 @@
+"""Unit tests for paper-trading engine and state persistence."""
+
 import pytest
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
