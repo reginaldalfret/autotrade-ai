@@ -1,3 +1,5 @@
+"""External information manager coordinating fetch, dedup, and relevance scoring."""
+
 from datetime import datetime, timezone
 from typing import List, Optional, Dict, Any
 
