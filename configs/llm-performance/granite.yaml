@@ -1,3 +1,4 @@
+# Hardware and inference performance profile for Granite local LLM.
 model_id: granite
 runtime: ollama
 context_size: 2048
