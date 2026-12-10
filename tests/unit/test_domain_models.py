@@ -1,3 +1,5 @@
+"""Unit tests for core domain dataclasses and enumerations."""
+
 import pytest
 from datetime import datetime
 from mobitrade.domain.enums import Action, OrderSide, OrderType, OrderStatus, AccountState, RiskDecision
