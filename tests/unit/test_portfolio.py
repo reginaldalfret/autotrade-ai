@@ -1,3 +1,5 @@
+"""Unit tests for portfolio position tracking and P&L calculations."""
+
 import pytest
 from datetime import datetime
 from mobitrade.domain.enums import OrderSide
