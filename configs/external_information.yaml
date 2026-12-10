@@ -1,3 +1,4 @@
+# External news, macro, and NSE filing ingestion settings.
 external_information:
   version: "1.0.0"
   caching:
