@@ -1,3 +1,5 @@
+"""Unit tests for YAML configuration loading and validation."""
+
 import pytest
 from mobitrade.config.settings import load_yaml_config
 from mobitrade.config.model_registry import ModelRegistry
