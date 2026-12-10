@@ -1,3 +1,5 @@
+"""Relevance scoring linking external news items to NSE symbols."""
+
 from datetime import datetime, timedelta
 from typing import Optional, Dict
 from mobitrade.domain.information_models import ExternalInformation, RelevanceLevel, InformationCategory
