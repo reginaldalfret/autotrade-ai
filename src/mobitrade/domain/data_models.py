@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/data_models.py — autotrade-ai component.
 """Core domain dataclasses for bars, signals, orders, and trades."""
 
 from datetime import datetime, date, time, timedelta
