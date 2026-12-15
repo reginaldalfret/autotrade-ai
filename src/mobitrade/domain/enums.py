@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/enums.py — autotrade-ai component.
 """Domain enumerations for order sides, regimes, signals, and statuses."""
 
 from enum import Enum
