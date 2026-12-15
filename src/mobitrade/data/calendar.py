@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/calendar.py — autotrade-ai component.
 """NSE market trading calendar, holidays, and session hours."""
 
 from datetime import datetime, date, time
