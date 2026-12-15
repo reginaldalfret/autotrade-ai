@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/paper_commands.py — autotrade-ai component.
 """CLI commands for running and inspecting paper-trading sessions."""
 
 import click
