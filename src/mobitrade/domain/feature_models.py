@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/feature_models.py — autotrade-ai component.
 """Dataclasses representing engineered technical and market features."""
 
 from datetime import datetime
