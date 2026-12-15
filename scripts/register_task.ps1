@@ -1,3 +1,4 @@
+# Module: scripts/register_task.ps1 — autotrade-ai component.
 # Windows Task Scheduler registration script for AutoTrade AI.
 # Register AutoTrade AI - Start on Login Scheduled Task
 $TaskName = "AutoTrade AI - Start on Login"
