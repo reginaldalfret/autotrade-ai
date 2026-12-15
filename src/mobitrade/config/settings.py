@@ -1,3 +1,4 @@
+# Module: src/mobitrade/config/settings.py — autotrade-ai component.
 """Application settings loader backed by YAML configs and env vars."""
 
 from pathlib import Path
