@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/repository.py — autotrade-ai component.
 """Persistence repository for market bars and trading artifacts."""
 
 import os
