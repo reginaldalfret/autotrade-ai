@@ -1,3 +1,4 @@
+# Module: src/mobitrade/analytics/engine.py — autotrade-ai component.
 # Core analytics engine computing portfolio and strategy metrics.
 """
 Comprehensive Performance Analytics Engine.
