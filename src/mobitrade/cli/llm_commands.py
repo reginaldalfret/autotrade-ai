@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/llm_commands.py — autotrade-ai component.
 """CLI commands for managing and benchmarking local LLMs."""
 
 import click
