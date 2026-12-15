@@ -1,3 +1,4 @@
+# Module: src/mobitrade/analytics/metrics.py — autotrade-ai component.
 # Quantitative performance metrics (Sharpe, drawdown, win rate).
 """
 Mathematical Performance Metrics Engine.
