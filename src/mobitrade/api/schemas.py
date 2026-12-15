@@ -1,3 +1,4 @@
+# Module: src/mobitrade/api/schemas.py — autotrade-ai component.
 # Pydantic request and response schemas for the MobiTrade API.
 """
 Pydantic Schemas for AutoTrade AI Local Operator API.
