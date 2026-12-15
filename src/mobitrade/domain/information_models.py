@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/information_models.py — autotrade-ai component.
 """Domain models for external news, macro, and corporate announcements."""
 
 import hashlib
