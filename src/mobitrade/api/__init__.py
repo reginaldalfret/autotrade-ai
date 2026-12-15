@@ -1,3 +1,4 @@
+# Module: src/mobitrade/api/__init__.py — autotrade-ai component.
 """
 AutoTrade AI - Local Operator API Layer.
 """
