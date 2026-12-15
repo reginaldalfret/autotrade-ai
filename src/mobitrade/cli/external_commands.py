@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/external_commands.py — autotrade-ai component.
 """CLI commands for fetching external news and macro information."""
 
 import click
