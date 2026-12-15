@@ -1,3 +1,4 @@
+# Module: scripts/run_today_session.py — autotrade-ai component.
 # Script to run a live or simulated NSE trading session for the current day.
 """
 AutoTrade AI - Today's Live Paper-Trading Session Runner (2026-09-17).
