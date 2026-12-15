@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/account.py — autotrade-ai component.
 """Domain model for paper-trading account balances and margin."""
 
 from datetime import datetime
