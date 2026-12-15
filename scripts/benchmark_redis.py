@@ -1,3 +1,4 @@
+# Module: scripts/benchmark_redis.py — autotrade-ai component.
 """Benchmark script measuring local Redis throughput and latency."""
 
 import time
