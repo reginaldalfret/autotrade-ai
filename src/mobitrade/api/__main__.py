@@ -1,3 +1,4 @@
+# Module: src/mobitrade/api/__main__.py — autotrade-ai component.
 """
 Main entrypoint for running the AutoTrade AI Local Operator API with uvicorn.
 Usage: python -m mobitrade.api
