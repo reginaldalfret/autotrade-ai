@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/local_provider.py — autotrade-ai component.
 """Local cached OHLCV market data provider."""
 
 import json
