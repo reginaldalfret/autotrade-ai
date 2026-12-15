@@ -1,3 +1,4 @@
+# Module: src/autotrade_ai/api.py — autotrade-ai component.
 # AutoTrade AI FastAPI application entrypoint and endpoint exports.
 """
 AutoTrade AI Local Operator API runner.
