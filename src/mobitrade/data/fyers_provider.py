@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/fyers_provider.py — autotrade-ai component.
 """Market data provider adapter for Fyers NSE feeds."""
 
 import os
