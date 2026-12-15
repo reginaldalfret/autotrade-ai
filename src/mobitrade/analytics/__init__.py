@@ -1,3 +1,4 @@
+# Module: src/mobitrade/analytics/__init__.py — autotrade-ai component.
 """
 Performance Analytics Engine package.
 Provides metrics, tournament ranking, and reconciliation.
