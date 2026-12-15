@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/data_commands.py — autotrade-ai component.
 """CLI commands for downloading, validating, and managing market data."""
 
 import click
