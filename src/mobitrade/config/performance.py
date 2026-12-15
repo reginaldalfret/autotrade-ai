@@ -1,3 +1,4 @@
+# Module: src/mobitrade/config/performance.py — autotrade-ai component.
 # Performance tuning and hardware acceleration configuration helpers.
 """
 LLM Performance Profile module for AutoTrade AI.
