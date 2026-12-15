@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/scanner_commands.py — autotrade-ai component.
 """CLI commands for running the NSE opportunity scanner."""
 
 import click
