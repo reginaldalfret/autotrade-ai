@@ -1,3 +1,4 @@
+# Module: src/mobitrade/analytics/tournament.py — autotrade-ai component.
 # Multi-LLM trading tournament evaluation and ranking logic.
 """
 8-Model Tournament Leaderboard & Standings Engine.
