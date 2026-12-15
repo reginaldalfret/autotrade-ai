@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/manager.py — autotrade-ai component.
 """Data manager coordinating market data providers and caching."""
 
 import uuid
