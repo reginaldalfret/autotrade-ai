@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/main.py — autotrade-ai component.
 """Main CLI entrypoint registering all AutoTrade AI subcommands."""
 
 import click
