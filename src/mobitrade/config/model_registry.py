@@ -1,3 +1,4 @@
+# Module: src/mobitrade/config/model_registry.py — autotrade-ai component.
 """Registry of supported local LLM configurations and capabilities."""
 
 from pathlib import Path
