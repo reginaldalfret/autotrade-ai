@@ -1,3 +1,4 @@
+# Module: scripts/windows_start_autotrade.ps1 — autotrade-ai component.
 <#
 .SYNOPSIS
     AutoTrade AI - Windows Logon Auto-Start Launcher.
