@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/report_commands.py — autotrade-ai component.
 # CLI commands for generating daily and periodic trading reports.
 """
 CLI commands for Automated Daily PDF Report Generation.
