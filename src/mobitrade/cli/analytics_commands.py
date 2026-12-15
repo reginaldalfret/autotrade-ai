@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/analytics_commands.py — autotrade-ai component.
 # CLI commands for running portfolio and benchmark analytics.
 """
 CLI commands for Performance Analytics & Tournament Standings.
