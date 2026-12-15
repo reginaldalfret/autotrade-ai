@@ -1,3 +1,4 @@
+# Module: src/mobitrade/data/validator.py — autotrade-ai component.
 """Market data integrity and schema validation checks."""
 
 import hashlib
