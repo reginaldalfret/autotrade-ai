@@ -1,3 +1,4 @@
+# Module: src/autotrade_ai/hermes.py — autotrade-ai component.
 # Hermes integration helpers for agent orchestration and messaging.
 """
 Hermes operator adapter export for autotrade_ai package.
