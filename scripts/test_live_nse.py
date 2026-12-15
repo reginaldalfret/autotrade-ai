@@ -1,3 +1,4 @@
+# Module: scripts/test_live_nse.py — autotrade-ai component.
 """Integration smoke test verifying live NSE data connectivity."""
 
 import requests
