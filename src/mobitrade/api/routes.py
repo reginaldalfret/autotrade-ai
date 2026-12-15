@@ -1,3 +1,4 @@
+# Module: src/mobitrade/api/routes.py — autotrade-ai component.
 # REST API routes for dashboard data, models, and paper trading.
 """
 FastAPI Routes for AutoTrade AI Local Operator API.
