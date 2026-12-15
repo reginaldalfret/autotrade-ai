@@ -1,3 +1,4 @@
+# Module: src/mobitrade/config/__init__.py — autotrade-ai component.
 """
 Configuration module for AutoTrade AI.
 """
