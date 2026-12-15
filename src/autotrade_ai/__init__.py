@@ -1,3 +1,4 @@
+# Module: src/autotrade_ai/__init__.py — autotrade-ai component.
 """
 AutoTrade AI - Public Package Wrapper.
 """
