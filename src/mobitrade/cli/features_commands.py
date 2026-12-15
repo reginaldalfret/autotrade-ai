@@ -1,3 +1,4 @@
+# Module: src/mobitrade/cli/features_commands.py — autotrade-ai component.
 """CLI commands for feature engineering pipelines."""
 
 import click
