@@ -1,3 +1,4 @@
+# Module: src/mobitrade/api/app.py — autotrade-ai component.
 # FastAPI app factory and middleware configuration for MobiTrade.
 """
 FastAPI Application Factory for AutoTrade AI Local Operator API.
