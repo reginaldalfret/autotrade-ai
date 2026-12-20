@@ -1,3 +1,4 @@
+# Module: src/mobitrade/hermes/tools.py — autotrade-ai component.
 # Tool definitions exposed to Hermes trading agents.
 """
 Hermes Tool Definitions and Dispatcher for AutoTrade AI.
