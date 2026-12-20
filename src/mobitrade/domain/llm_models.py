@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/llm_models.py — autotrade-ai component.
 """Structured request and decision schemas for local LLM inference."""
 
 from datetime import datetime
