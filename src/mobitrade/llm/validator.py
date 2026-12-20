@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/validator.py — autotrade-ai component.
 """JSON schema and guardrail validator for LLM trading decisions."""
 
 import json
