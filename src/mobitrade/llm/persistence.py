@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/persistence.py — autotrade-ai component.
 """Persistence helpers for LLM prompts, responses, and benchmark runs."""
 
 import sqlite3
