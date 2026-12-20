@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/scheduler.py — autotrade-ai component.
 """Scheduler coordinating multi-LLM round-robin or parallel evaluation."""
 
 import uuid
