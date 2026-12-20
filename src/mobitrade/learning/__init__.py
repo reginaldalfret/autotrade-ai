@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/__init__.py — autotrade-ai component.
 """
 AutoTrade AI Self-Learning & Continuous Improvement Layer.
 """
