@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/analysis.py — autotrade-ai component.
 # Post-trade learning analysis identifying winning and losing patterns.
 """
 Trade Error Analysis and Statistical Pattern Discovery for AutoTrade AI.
