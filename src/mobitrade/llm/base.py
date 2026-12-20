@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/base.py — autotrade-ai component.
 """Abstract base class for local LLM provider implementations."""
 
 from abc import ABC, abstractmethod
