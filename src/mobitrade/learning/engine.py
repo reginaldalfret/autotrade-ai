@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/engine.py — autotrade-ai component.
 # Adaptive learning engine updating prompt and strategy insights.
 """
 AutoTrade AI Self-Learning & Continuous Improvement Engine (Phase 11).
