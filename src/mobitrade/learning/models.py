@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/models.py — autotrade-ai component.
 # Domain models for learning insights and evaluation records.
 """
 Domain and Data Models for AutoTrade AI Self-Learning Engine (Phase 11).
