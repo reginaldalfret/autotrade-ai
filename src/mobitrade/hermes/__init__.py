@@ -1,3 +1,4 @@
+# Module: src/mobitrade/hermes/__init__.py — autotrade-ai component.
 """
 Hermes Operator Integration for AutoTrade AI.
 Safe client and tool adapter for external Hermes agent operator tooling.
