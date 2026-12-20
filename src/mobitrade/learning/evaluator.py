@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/evaluator.py — autotrade-ai component.
 # Evaluator scoring historical LLM trading decisions against outcomes.
 """
 Deterministic Replay Evaluator and Overfitting Validator for AutoTrade AI.
