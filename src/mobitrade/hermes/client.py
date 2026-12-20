@@ -1,3 +1,4 @@
+# Module: src/mobitrade/hermes/client.py — autotrade-ai component.
 # Client wrapper for Hermes orchestration and agent communication.
 """
 HTTP Client for Hermes Operator interacting with AutoTrade AI Local Operator API.
