@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/reporting.py — autotrade-ai component.
 """Domain models for daily and tournament trading reports."""
 
 from datetime import datetime
