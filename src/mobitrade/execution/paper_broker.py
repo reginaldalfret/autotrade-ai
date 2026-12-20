@@ -1,3 +1,4 @@
+# Module: src/mobitrade/execution/paper_broker.py — autotrade-ai component.
 """Simulated paper-trading broker executing orders with slippage and fees."""
 
 import uuid
