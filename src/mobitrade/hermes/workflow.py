@@ -1,3 +1,4 @@
+# Module: src/mobitrade/hermes/workflow.py — autotrade-ai component.
 # Workflow orchestration connecting scanner, LLMs, and paper execution.
 """
 Hermes Operator Example Workflows for AutoTrade AI.
