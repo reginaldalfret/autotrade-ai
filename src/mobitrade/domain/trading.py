@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/trading.py — autotrade-ai component.
 """Domain models for trading orders, fills, and positions."""
 
 from datetime import datetime
