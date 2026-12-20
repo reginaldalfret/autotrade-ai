@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/generator.py — autotrade-ai component.
 # Insight generator synthesizing structured lessons from trade logs.
 """
 Candidate Strategy Improvement Generator for AutoTrade AI.
