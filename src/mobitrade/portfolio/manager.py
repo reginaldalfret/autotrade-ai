@@ -1,3 +1,4 @@
+# Module: src/mobitrade/portfolio/manager.py — autotrade-ai component.
 """Portfolio manager tracking cash, holdings, exposure, and P&L."""
 
 from datetime import datetime
