@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/models.py — autotrade-ai component.
 """Core shared domain models across MobiTrade modules."""
 
 from datetime import datetime
