@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/risk.py — autotrade-ai component.
 """Domain types for risk checks, limits, and position sizing."""
 
 from datetime import datetime
