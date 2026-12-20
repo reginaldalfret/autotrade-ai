@@ -1,3 +1,4 @@
+# Module: src/mobitrade/logging/audit.py — autotrade-ai component.
 # Immutable structured audit logger for trading and model decisions.
 """
 Tamper-evident Cryptographic Audit Logging Layer.
