@@ -1,3 +1,4 @@
+# Module: src/mobitrade/paper/engine.py — autotrade-ai component.
 """Paper-trading simulation engine orchestrating market ticks and orders."""
 
 import uuid
