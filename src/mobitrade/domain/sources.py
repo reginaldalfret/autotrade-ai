@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/sources.py — autotrade-ai component.
 """Domain models for external information source provenance."""
 
 from datetime import datetime
