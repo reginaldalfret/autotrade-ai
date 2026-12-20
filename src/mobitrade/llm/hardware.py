@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/hardware.py — autotrade-ai component.
 # Hardware capability detection for local CPU/GPU LLM acceleration.
 """
 AutoTrade AI - Hardware & GPU Environment Detection Module.
