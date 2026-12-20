@@ -1,3 +1,4 @@
+# Module: src/mobitrade/features/engine.py — autotrade-ai component.
 """Feature engineering engine computing indicators from OHLCV bars."""
 
 import math
