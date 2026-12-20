@@ -1,3 +1,4 @@
+# Module: src/mobitrade/logging/runtime_monitor.py — autotrade-ai component.
 # Runtime telemetry and health monitor for trading sessions.
 """
 In-Process Runtime Activity Monitor for AutoTrade AI (Phase 12).
