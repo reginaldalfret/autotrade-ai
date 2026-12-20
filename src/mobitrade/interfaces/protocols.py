@@ -1,3 +1,4 @@
+# Module: src/mobitrade/interfaces/protocols.py — autotrade-ai component.
 """Typing protocols defining provider, broker, and LLM interfaces."""
 
 from typing import Protocol, List, Optional
