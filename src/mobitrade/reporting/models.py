@@ -1,3 +1,4 @@
+# Module: src/mobitrade/reporting/models.py — autotrade-ai component.
 # Structured data models for generated trading reports.
 """
 Data models for Daily Trading Reports.
