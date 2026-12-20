@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/ollama_provider.py — autotrade-ai component.
 """Ollama HTTP provider client for running local LLMs."""
 
 import json
