@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/snapshot.py — autotrade-ai component.
 """Point-in-time market and portfolio snapshot domain models."""
 
 import uuid
