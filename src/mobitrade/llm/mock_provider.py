@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/mock_provider.py — autotrade-ai component.
 """Deterministic mock LLM provider for offline tests and dry runs."""
 
 import json
