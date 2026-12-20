@@ -1,3 +1,4 @@
+# Module: src/mobitrade/domain/scanner_models.py — autotrade-ai component.
 """Domain models for NSE opportunity scanner candidates and scores."""
 
 from datetime import datetime
