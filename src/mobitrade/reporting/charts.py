@@ -1,3 +1,4 @@
+# Module: src/mobitrade/reporting/charts.py — autotrade-ai component.
 # Chart generation helpers for equity curves and performance visuals.
 """
 Deterministic Matplotlib Chart Generator for Daily PDF Reports.
