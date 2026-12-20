@@ -1,3 +1,4 @@
+# Module: src/mobitrade/reporting/__init__.py — autotrade-ai component.
 """
 Daily PDF Trading Reporting package.
 Provides automated generation of multi-page executive reports with ReportLab.
