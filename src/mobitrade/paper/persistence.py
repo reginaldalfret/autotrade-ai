@@ -1,3 +1,4 @@
+# Module: src/mobitrade/paper/persistence.py — autotrade-ai component.
 """Persistence layer for paper-trading state and trade history."""
 
 import sqlite3
