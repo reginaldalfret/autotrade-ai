@@ -1,3 +1,4 @@
+# Module: src/mobitrade/reporting/generator.py — autotrade-ai component.
 # Report generator compiling daily and session trading summaries.
 """
 Automated Executive Daily PDF Trading Report Generator.
