@@ -1,3 +1,4 @@
+# Module: src/mobitrade/llm/__init__.py — autotrade-ai component.
 from mobitrade.domain.llm_models import (
     LLMAction,
     ValidationStatus,
