@@ -1,3 +1,4 @@
+# Module: src/mobitrade/risk/engine.py — autotrade-ai component.
 """Risk management engine enforcing drawdown, exposure, and order limits."""
 
 from datetime import datetime
