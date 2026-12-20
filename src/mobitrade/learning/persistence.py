@@ -1,3 +1,4 @@
+# Module: src/mobitrade/learning/persistence.py — autotrade-ai component.
 # Persistence layer storing learning artifacts and evaluations.
 """
 SQLite Persistence Layer for AutoTrade AI Self-Learning Engine.
