@@ -1,3 +1,4 @@
+# Module: src/mobitrade/risk/trailing_stop.py — autotrade-ai component.
 """Trailing stop-loss calculation and trigger evaluation logic."""
 
 from typing import Dict, Optional
