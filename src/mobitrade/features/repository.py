@@ -1,3 +1,4 @@
+# Module: src/mobitrade/features/repository.py — autotrade-ai component.
 """Persistence repository for computed feature vectors."""
 
 from pathlib import Path
