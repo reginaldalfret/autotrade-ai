@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/LearningPanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** Panel summarizing model learning metrics and feedback loops. */
 import React from 'react';
