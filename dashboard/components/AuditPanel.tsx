@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/AuditPanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** Panel displaying immutable trading and LLM decision audit logs. */
 import React, { useState } from 'react';
