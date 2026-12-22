@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/manager.py — autotrade-ai component.
 """External information manager coordinating fetch, dedup, and relevance scoring."""
 
 from datetime import datetime, timezone
