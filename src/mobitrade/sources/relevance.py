@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/relevance.py — autotrade-ai component.
 """Relevance scoring linking external news items to NSE symbols."""
 
 from datetime import datetime, timedelta
