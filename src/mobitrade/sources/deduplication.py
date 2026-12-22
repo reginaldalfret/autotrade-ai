@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/deduplication.py — autotrade-ai component.
 """Deduplication helpers removing duplicate news and announcement items."""
 
 import re
