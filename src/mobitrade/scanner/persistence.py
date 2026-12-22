@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/persistence.py — autotrade-ai component.
 """Persistence helpers for opportunity scanner snapshots and results."""
 
 import sqlite3
