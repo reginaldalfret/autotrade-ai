@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/TradingKpiCards.tsx — autotrade-ai dashboard component.
+ */
 
 /** Summary KPI cards for win rate, Sharpe, drawdown, and P&L. */
 import React from 'react';
