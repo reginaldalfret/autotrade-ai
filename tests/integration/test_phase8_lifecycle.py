@@ -1,3 +1,4 @@
+# Module: tests/integration/test_phase8_lifecycle.py — autotrade-ai component.
 # Integration tests verifying end-to-end Phase 8 trading lifecycle.
 """
 Phase 8 End-to-End Integration Lifecycle Test.
