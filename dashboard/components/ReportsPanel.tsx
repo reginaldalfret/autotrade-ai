@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/ReportsPanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** Panel for viewing and exporting generated trading reports. */
 import React from 'react';
