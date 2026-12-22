@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/TradingMonitor.tsx — autotrade-ai dashboard component.
+ */
 
 /** Live trading session monitor coordinating market and model updates. */
 import React from 'react';
