@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/PositionsTable.tsx — autotrade-ai dashboard component.
+ */
 
 /** Table of open paper-trading positions and unrealized P&L. */
 import React from 'react';
