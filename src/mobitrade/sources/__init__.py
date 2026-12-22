@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/__init__.py — autotrade-ai component.
 from mobitrade.domain.information_models import (
     SourceType,
     InformationCategory,
