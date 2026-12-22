@@ -1,3 +1,4 @@
+# Module: tests/unit/test_account_state.py — autotrade-ai component.
 """Unit tests for paper-trading account state and margin accounting."""
 
 import pytest
