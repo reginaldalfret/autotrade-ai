@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/__init__.py — autotrade-ai component.
 from mobitrade.domain.scanner_models import (
     RejectionReason,
     OpportunityScore,
