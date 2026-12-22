@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/universe.py — autotrade-ai component.
 """NSE equity universe loader and symbol metadata definitions."""
 
 from datetime import datetime, date
