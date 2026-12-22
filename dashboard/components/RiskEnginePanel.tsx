@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/RiskEnginePanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** Panel surfacing risk engine limits, exposure, and guardrails. */
 import React from 'react';
