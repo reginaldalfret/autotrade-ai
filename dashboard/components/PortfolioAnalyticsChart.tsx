@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/PortfolioAnalyticsChart.tsx — autotrade-ai dashboard component.
+ */
 
 /** Chart component visualizing equity curve and portfolio analytics. */
 import React from 'react';
