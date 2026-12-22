@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/nse_provider.py — autotrade-ai component.
 """NSE corporate filings and exchange announcement provider."""
 
 import uuid
