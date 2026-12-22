@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/SystemStatusPanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** System health panel for local services, Redis, and Ollama. */
 import React from 'react';
