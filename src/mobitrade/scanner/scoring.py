@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/scoring.py — autotrade-ai component.
 """Composite scoring functions for ranking scanned NSE candidates."""
 
 import math
