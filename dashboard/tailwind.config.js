@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module: dashboard/tailwind.config.js — autotrade-ai dashboard component.
+ */
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
