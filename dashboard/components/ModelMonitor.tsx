@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/ModelMonitor.tsx — autotrade-ai dashboard component.
+ */
 
 /** Monitor tracking latency and throughput across eight local LLMs. */
 import React from 'react';
