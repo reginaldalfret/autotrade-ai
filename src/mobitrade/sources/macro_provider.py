@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/macro_provider.py — autotrade-ai component.
 """Provider fetching macroeconomic indicators and RBI/market releases."""
 
 import uuid
