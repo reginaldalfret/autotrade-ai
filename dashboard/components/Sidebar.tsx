@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/Sidebar.tsx — autotrade-ai dashboard component.
+ */
 
 /** Dashboard navigation sidebar component. */
 import React from 'react';
