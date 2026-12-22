@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/persistence.py — autotrade-ai component.
 """Persistence layer for ingested external information items."""
 
 import json
