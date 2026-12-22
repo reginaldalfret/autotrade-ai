@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/TradesTable.tsx — autotrade-ai dashboard component.
+ */
 
 /** Table of executed paper trades with timestamps and fill prices. */
 import React from 'react';
