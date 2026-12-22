@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/ActiveModelCard.tsx — autotrade-ai dashboard component.
+ */
 
 /** Card displaying the currently active local LLM and runtime status. */
 import React from 'react';
