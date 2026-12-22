@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/AnalyticsPanel.tsx — autotrade-ai dashboard component.
+ */
 
 /** Panel presenting strategy performance analytics and return breakdowns. */
 import React from 'react';
