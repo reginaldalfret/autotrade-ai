@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/app/page.tsx — autotrade-ai dashboard component.
+ */
 
 /** Main AutoTrade AI trading research and paper-trading dashboard page. */
 import React, { useState, useEffect, useCallback } from 'react';
