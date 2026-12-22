@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/scanner.py — autotrade-ai component.
 """Main NSE opportunity scanner ranking actionable equity setups."""
 
 import uuid
