@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/TopStatusBar.tsx — autotrade-ai dashboard component.
+ */
 
 /** Top status bar showing market state and active session indicators. */
 import React, { useState, useEffect } from 'react';
