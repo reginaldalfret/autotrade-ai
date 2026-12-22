@@ -1,4 +1,7 @@
 'use client';
+/**
+ * @fileoverview Module: dashboard/components/LiveActivityFeed.tsx — autotrade-ai dashboard component.
+ */
 
 /** Real-time activity feed of scanner, LLM, and paper-trade events. */
 import React from 'react';
