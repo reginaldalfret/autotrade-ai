@@ -1,3 +1,4 @@
+# Module: tests/integration/test_session_lifecycle.py — autotrade-ai component.
 """Integration tests covering full paper-trading session lifecycle."""
 
 import pytest
