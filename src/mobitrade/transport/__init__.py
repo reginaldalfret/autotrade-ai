@@ -1,3 +1,4 @@
+# Module: src/mobitrade/transport/__init__.py — autotrade-ai component.
 """
 Transport & Event Streaming Layer for AutoTrade AI (Phase 13).
 Provides Redis Streams, Pub/Sub, and high-speed in-memory caching
