@@ -1,3 +1,4 @@
+# Module: src/mobitrade/transport/redis_service.py — autotrade-ai component.
 # Redis pub/sub and state cache transport service.
 """
 Redis Fast Event & Execution Pipeline Service (Phase 13).
