@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/news_provider.py — autotrade-ai component.
 """News feed provider for NSE equity and sector headlines."""
 
 import uuid
