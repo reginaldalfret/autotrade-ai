@@ -1,3 +1,4 @@
+# Module: src/mobitrade/sources/base.py — autotrade-ai component.
 """Base interface for external market news and macro data sources."""
 
 from abc import ABC, abstractmethod
