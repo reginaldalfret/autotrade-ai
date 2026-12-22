@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module: dashboard/next.config.js — autotrade-ai dashboard component.
+ */
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
