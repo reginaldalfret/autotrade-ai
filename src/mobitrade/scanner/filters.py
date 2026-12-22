@@ -1,3 +1,4 @@
+# Module: src/mobitrade/scanner/filters.py — autotrade-ai component.
 """Liquidity, price, and volatility filters for NSE symbol screening."""
 
 from datetime import datetime
